@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunmun Hotel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Header with Logo -->
+  <header class="text-center py-4 d-flex align-items-center justify-content-center" style="gap: 18px;">
+    <img src="./imgs/logo.png" alt="Kunmun Hotel Logo" style="height:84px; width:auto; opacity:0.95; margin-bottom:0;">
+    <h1 class="section-header mb-0" style="margin-top:0.1em; font-size:3rem; text-align:left;">Kunmun Hotel</h1>
+  </header>
+
+  <!-- Navigation Bar to Scroll to Sections -->
+  <div class="container my-5">
+    <div class="row justify-content-center text-center gap-3">
+      <div class="col-md-3">
+        <a href="#lunch-section" class="btn btn-outline-warning w-100 py-3 fw-bold">🍱 Lunch</a>
+      </div>
+      <div class="col-md-3">
+        <a href="#dinner-section" class="btn btn-outline-danger w-100 py-3 fw-bold">🍽️ Dinner</a>
+      </div>
+      <div class="col-md-3">
+        <a href="#monthly-section" class="btn btn-outline-success w-100 py-3 fw-bold">📅 Monthly Menu</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- LUNCH SECTION -->
+  <section id="lunch-section" class="container my-5">
+    <!-- Veg/Non-Veg Toggle Centered and at Section Start -->
+
+    <h2 class="section-header gradient-header mb-2">
+      🍱 Lunch Menu
+    </h2>
+    <span class="section-tagline">Savor the flavors of our chef’s special lunch creations!</span>
+    <div class="d-flex justify-content-center mb-4">
+      <div class="btn-group" role="group" aria-label="Veg/Non-Veg Toggle">
+        <button type="button" class="btn btn-success active" id="lunchVegBtn">Veg</button>
+        <button type="button" class="btn btn-danger" id="lunchNonVegBtn">Non-Veg</button>
+      </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4" id="lunchCards">
+
+      <!-- Visible Veg Card -->
+      <div class="col veg-card">
+        <div class="card h-100 show-details" data-title="VegThali" data-price="₹70.00" data-img="./imgs/VegThali.png"
+          data-description="A wholesome platter with a variety of vegetarian dishes, served with rice and bread.">
+          <img src="./imgs/VegThali.png" class="card-img-top" alt="Veg Thali">
+          <div class="card-body text-center">
+            <h5 class="card-title">Veg Thali</h5>
+            <p class="card-text fw-bold text-success">₹70.00</p>
+
+          </div>
+        </div>
+      </div>
+      <div class="col veg-card">
+        <div class="card h-100 show-details" data-title="Mushroom Thali" data-price="₹130.00"
+          data-img="./imgs/mashroomThali.png"
+          data-description="Fragrant rice with veggies and your choice of protein, stir-fried in a wok.">
+          <img src="./imgs/mashroomThali.png" class="card-img-top" alt="Mushroom Thali" data-price="₹130.00">
+          <div class="card-body text-center">
+            <h5 class="card-title">Mushroom Thali</h5>
+            <p class="card-text fw-bold text-success">₹130.00</p>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Hidden Veg Card -->
+      <div class="col veg-card hidden-lunch d-none">
+        <div class="card h-100 show-details" data-title="Paneer Thali" data-price=" ₹130.00"
+          data-img="./imgs/PaneerThali.png"
+          data-description="Delicious paneer dishes served with rice, bread, and a side of salad.">
+          <img src="./imgs/PaneerThali.png" class="card-img-top" alt="Paneer Thali">
+          <div class="card-body text-center">
+            <h5 class="card-title">Paneer Thali</h5>
+            <p class="card-text fw-bold text-success">₹130.00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col veg-card hidden-lunch d-none">
+        <div class="card h-100 show-details" data-title="Veg Biriyani" data-price="₹90.00"
+          data-img="./imgs/VegBiriyani.jpg"
+          data-description="Aromatic basmati rice cooked with mixed vegetables and spices.">
+          <img src="./imgs/VegBiriyani.jpg" class="card-img-top" alt="Veg Biriyani">
+          <div class="card-body text-center">
+            <h5 class="card-title">Veg Biriyani</h5>
+            <p class="card-text fw-bold text-success">₹90.00</p>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Visible Non-Veg Card -->
+      <div class="col nonveg-card d-none">
+        <div class="card h-100 show-details" data-title="FishThali" data-price="₹90.00" data-img="./imgs/fishThali.png"
+          data-description="Juicy mutton pieces cooked with fragrant rice and traditional spices.">
+          <img src="./imgs/fishThali.png" class="card-img-top" alt="Fish Thali">
+          <div class="card-body text-center">
+            <h5 class="card-title">Fish Thali</h5>
+            <p class="card-text fw-bold text-success">₹90.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hidden Non-Veg Card -->
+      <div class="col nonveg-card hidden-lunch d-none">
+        <div class="card h-100 show-details" data-title="Chicken Biryani" data-price="₹120.00"
+          data-img="./imgs/ChickenBiryani.png"
+          data-description="Flavorful vegetarian biryani with soft paneer cubes and saffron rice.">
+          <img src="./imgs/ChickenBiryani.png" class="card-img-top" alt="Chicken Biryani">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chicken Biryani</h5>
+            <p class="card-text fw-bold text-success">₹120.00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col nonveg-card hidden-lunch d-none">
+        <div class="card h-100 show-details" data-title="Egg Thali" data-price="₹120.00" data-img="./imgs/EggThali.jpg"
+          data-description="A delightful assortment of egg dishes served with rice and bread.">
+          <img src="./imgs/EggThali.jpg" class="card-img-top" alt="Egg Thali">
+          <div class="card-body text-center">
+            <h5 class="card-title">Egg Thali</h5>
+            <p class="card-text fw-bold text-success">₹120.00</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- View More Button -->
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-primary" id="viewMoreBtn">View More</button>
+    </div>
+  </section>
+
+
+  <div id="detailPanel" class="container my-5 d-none">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow-lg">
+          <img id="detailImage" src="" class="card-img-top" alt="Detailed Image">
+          <div class="card-body">
+            <h4 id="detailTitle" class="card-title"></h4>
+            <p id="detailPrice" class="fw-bold text-success"></p>
+            <p id="detailDescription" class="card-text"></p>
+            <div class="text-end">
+              <button id="closeDetail" class="btn btn-danger mt-3">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- DINNER SECTION -->
+  <section id="dinner-section" class="container my-5">
+
+    <div class="d-flex align-items-center justify-content-between mb-2">
+      <h2 class="section-header gradient-header mb-0">
+        🍽️ Dinner Menu
+      </h2>
+      <!-- Filter Dinner Items Dropdown (right side of Dinner text) -->
+      <div class="dropdown ms-3">
+        <button class="btn btn-secondary dropdown-toggle" type="button" id="dinnerItemDropdown"
+          data-bs-toggle="dropdown" aria-expanded="false">
+          Dinner Items
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="dinnerItemDropdown">
+          <li><a class="dropdown-item dinner-filter" href="#" data-type="all">All</a></li>
+          <li><a class="dropdown-item dinner-filter" href="#" data-type="chowmin">Chowmin</a></li>
+          <li><a class="dropdown-item dinner-filter" href="#" data-type="roll">Roll</a></li>
+          <li><a class="dropdown-item dinner-filter" href="#" data-type="paratha">Paratha</a></li>
+        </ul>
+      </div>
+    </div>
+    <span class="section-tagline">Indulge in a delightful dinner experience, every night.</span>
+    <!-- Veg/Non-Veg Toggle Centered and at Section Start -->
+    <div class="d-flex justify-content-center mb-4">
+      <div class="btn-group" role="group" aria-label="Veg/Non-Veg Toggle">
+        <button type="button" class="btn btn-success active" id="dinnerVegBtn">Veg</button>
+        <button type="button" class="btn btn-danger" id="dinnerNonVegBtn">Non-Veg</button>
+
+      </div>
+    </div>
+    <div class="row row-cols-1 row-cols-md-4 g-4" id="dinnerCards">
+      <div class="col" data-type="chowmin">
+        <div class="card h-100 show-details" data-title="Chowmin" data-price="$10.00"
+          data-img="https://source.unsplash.com/600x400/?chowmin,food"
+          data-description="Tasty chowmin noodles stir-fried with vegetables and your choice of protein.">
+          <img src="https://source.unsplash.com/300x200/?chowmin,food" class="card-img-top" alt="Chowmin">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chowmin</h5>
+            <p class="card-text fw-bold text-success">$10.00</p>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-type="roll">
+        <div class="card h-100 show-details" data-title="Roll" data-price="$8.00"
+          data-img="https://source.unsplash.com/600x400/?roll,food"
+          data-description="Delicious roll with your choice of filling, wrapped in a soft flatbread.">
+          <img src="https://source.unsplash.com/300x200/?roll,food" class="card-img-top" alt="Roll">
+          <div class="card-body text-center">
+            <h5 class="card-title">Roll</h5>
+            <p class="card-text fw-bold text-success">$8.00</p>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-type="paratha">
+        <div class="card h-100 show-details" data-title="Paratha" data-price="$7.00"
+          data-img="https://source.unsplash.com/600x400/?paratha,food"
+          data-description="Flaky and buttery paratha served with curry and yogurt.">
+          <img src="https://source.unsplash.com/300x200/?paratha,food" class="card-img-top" alt="Paratha">
+          <div class="card-body text-center">
+            <h5 class="card-title">Paratha</h5>
+            <p class="card-text fw-bold text-success">$7.00</p>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-type="chowmin">
+        <div class="card h-100 show-details" data-title="Chowmin Special" data-price="$11.00"
+          data-img="https://source.unsplash.com/600x400/?chowmin,special"
+          data-description="Special chowmin with extra veggies and your choice of protein.">
+          <img src="https://source.unsplash.com/300x200/?chowmin,special" class="card-img-top" alt="Chowmin Special">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chowmin Special</h5>
+            <p class="card-text fw-bold text-success">$11.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hidden Dinner Cards -->
+      <div class="col d-none hidden-dinner">
+        <div class="card h-100 show-details" data-title="Dinner Pizza" data-price="$19.00"
+          data-img="https://source.unsplash.com/600x400/?pizza,food"
+          data-description="Stone-baked pizza with your choice of toppings and extra cheese.">
+          <img src="https://source.unsplash.com/300x200/?pizza,food" class="card-img-top" alt="Dinner Pizza">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dinner Pizza</h5>
+            <p class="card-text fw-bold text-success">$19.00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col d-none hidden-dinner">
+        <div class="card h-100 show-details" data-title="Fish Curry" data-price="$17.00"
+          data-img="https://source.unsplash.com/600x400/?fish,curry"
+          data-description="Spicy fish curry cooked in coconut milk and aromatic spices.">
+          <img src="https://source.unsplash.com/300x200/?fish,curry" class="card-img-top" alt="Fish Curry">
+          <div class="card-body text-center">
+            <h5 class="card-title">Fish Curry</h5>
+            <p class="card-text fw-bold text-success">$17.00</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- View More Button -->
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-primary" id="viewMoreDinnerBtn">View More</button>
+    </div>
+  </section>
+
+
+  <!-- MONTHLY MENU SECTION -->
+  <section id="monthly-section" class="container my-5">
+
+    <h2 class="section-header gradient-header mb-2">
+      📅 Monthly Menu
+    </h2>
+    <span class="section-tagline">Discover our exclusive monthly specials—crafted just for you!</span>
+    <!-- Add this line just below the Monthly Menu tagline and above the table -->
+    <span class="section-tagline" style="font-size:1.2rem; color:#ff7979; font-weight:700;">
+      Monthly Special Price: <span style="color:#27ae60;">₹3500</span>
+    </span>
+
+    <!-- Veg/Non-Veg Toggle Centered and at Section Start -->
+    <div class="d-flex justify-content-center mb-4">
+      <div class="btn-group" role="group" aria-label="Veg/Non-Veg Toggle">
+        <button type="button" class="btn btn-success active" id="monthlyVegBtn">Veg</button>
+        <button type="button" class="btn btn-danger" id="monthlyNonVegBtn">Non-Veg</button>
+      </div>
+    </div>
+
+    <!-- Veg Table (default visible) -->
+    <table id="monthlyVegTable" class="table table-bordered table-hover my-4 shadow-sm"
+      style="background:rgba(255,255,255,0.96); border-radius:14px; overflow:hidden;">
+      <thead class="table-warning text-center">
+        <tr>
+          <th style="width: 20%;">Day</th>
+          <th style="width: 40%;">Lunch Special</th>
+          <th style="width: 40%;">Dinner Special</th>
+        </tr>
+      </thead>
+      <tbody class="text-center align-middle">
+        <tr>
+          <td>Monday</td>
+          <td>Paneer Butter Masala with Naan</td>
+          <td>Chicken Biryani with Raita</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Veg Pulao & Mixed Veg Curry</td>
+          <td>Fish Curry & Steamed Rice</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Dal Makhani & Jeera Rice</td>
+          <td>Mutton Rogan Josh & Paratha</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Chole Bhature</td>
+          <td>Egg Curry & Rice</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Veg Mushroom Thali" data-price="₹130.00" & Manchurian</td>
+          <td>Butter Chicken & Naan</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Masala Dosa & Coconut Chutney</td>
+          <td>Paneer Tikka Masala & Rice</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>Special Thali</td>
+          <td>Chef's Special Dinner</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Non-Veg Table (hidden by default) -->
+    <table id="monthlyNonVegTable" class="table table-bordered table-hover my-4 shadow-sm d-none"
+      style="background:rgba(255,255,255,0.96); border-radius:14px; overflow:hidden;">
+      <thead class="table-danger text-center">
+        <tr>
+          <th style="width: 20%;">Day</th>
+          <th style="width: 40%;">Lunch Special</th>
+          <th style="width: 40%;">Dinner Special</th>
+        </tr>
+      </thead>
+      <tbody class="text-center align-middle">
+        <tr>
+          <td>Monday</td>
+          <td>Chicken Curry & Rice</td>
+          <td>Chicken Biryani with Raita</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Egg Curry & Rice</td>
+          <td>Fish Curry & Steamed Rice</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Mutton Curry & Paratha</td>
+          <td>Mutton Rogan Josh & Rice</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Fish Fry & Rice</td>
+          <td>Egg Masala & Roti</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Chicken Mushroom Thali" data-price="₹130.00"</td>
+          <td>Butter Chicken & Naan</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Special Non-Veg Thali</td>
+          <td>Fish Tikka Masala & Rice</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>Chef's Special Non-Veg Lunch</td>
+          <td>Chef's Special Non-Veg Dinner</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- View More Button -->
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-primary" id="viewMoreMonthlyBtn"></button>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="text-center py-4">
+    <p>© 2025 Kunmun Hotel. All rights reserved.</p>
+  </footer>
+
+
+  <button type="button" class="btn btn-warning btn-lg rounded-circle shadow back-to-top" id="backToTop">
+    ↑
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="index.js"></script>
+  <script>
+    document.querySelectorAll('.dinner-filter').forEach(item => {
+      item.addEventListener('click', function (e) {
+        e.preventDefault();
+        const type = this.getAttribute('data-type');
+        document.querySelectorAll('#dinnerCards .col').forEach(card => {
+          if (type === 'all' || card.getAttribute('data-type') === type) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+
+</html>

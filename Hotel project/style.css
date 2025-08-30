@@ -1,0 +1,378 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@600;700&family=Pacifico&family=Quicksand:wght@500;700&display=swap');
+
+.card-img-top {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s cubic-bezier(.4, 2, .6, 1), box-shadow 0.3s;
+}
+
+.card-img-top:hover {
+  transform: scale(1.07) rotate(-2deg);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+}
+
+/* Make the expanded card image sticky/fixed inside the detail panel */
+#detailPanel .card-img-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #fff;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card {
+  transition: box-shadow 0.3s, transform 0.3s;
+  border-radius: 18px;
+  border: none;
+  /* Modern, warm, and inviting card color for your restaurant theme */
+  background: linear-gradient(135deg, #fffbe6 60%, #f8f5f0 100%);
+  box-shadow: 0 2px 12px rgba(255, 190, 118, 0.10), 0 1.5px 8px rgba(255, 111, 97, 0.07);
+  overflow: hidden;
+  position: relative;
+}
+
+.card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.13);
+  transform: translateY(-6px) scale(1.03);
+}
+
+.card-body {
+  animation: fadeInUp 0.7s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section Headers - Elegant, bold, and with a gradient text effect */
+.section-header {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #ff6f61 60%, #ffbe76 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 2px;
+  margin-bottom: 0.3em;
+  animation: popIn 1s;
+  text-shadow: 0 4px 24px #ffbe7650;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+
+  80% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Section Taglines - Playful script with a highlight underline */
+.section-tagline {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.6rem;
+  color: #ffbe76;
+  margin-bottom: 2.5em;
+  letter-spacing: 1.5px;
+  animation: fadeInUp 1.2s;
+  text-shadow: 0 2px 8px #fffbe6cc;
+  font-weight: 500;
+  display: block;
+  text-align: center;
+  position: relative;
+}
+
+.section-tagline::after {
+  content: '';
+  display: block;
+  margin: 0.3em auto 0 auto;
+  width: 60px;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #ffbe76 60%, #b8e994 100%);
+  opacity: 0.5;
+}
+
+/* Card Titles - Modern, bold, and with a subtle shadow */
+.card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #ff7979;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px #fffbe6a0, 0 1px 0 #fff;
+}
+
+/* Card Body Text - Clean, soft, and slightly larger */
+.card-text {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.13rem;
+  color: #444;
+  letter-spacing: 0.2px;
+}
+
+/* Footer - Soft, friendly font with a touch of color */
+footer p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.13rem;
+  color: #b8b8b8;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 0 #fff;
+}
+
+/* Button Font - Bold Modern with a slight shadow */
+.btn {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.13rem;
+  text-shadow: 0 2px 8px #fffbe6a0;
+  border-radius: 30px;
+  padding-left: 1.5em;
+  padding-right: 1.5em;
+}
+
+body {
+  background: linear-gradient(135deg, #fffbe6 0%, #f8f5f0 40%, #f1f8ff 100%);
+  min-height: 100vh;
+  position: relative;
+  /* Subtle geometric pattern overlay using SVG */
+  background-image:
+    linear-gradient(135deg, #fffbe6 0%, #f8f5f0 40%, #f1f8ff 100%),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle opacity='0.07' cx='30' cy='30' r='28' stroke='%23ffbe76' stroke-width='4'/%3E%3Crect opacity='0.06' x='10' y='10' width='16' height='16' rx='4' fill='%23b8e994'/%3E%3Crect opacity='0.06' x='34' y='34' width='12' height='12' rx='3' fill='%23ff7979'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: auto, 120px 120px;
+}
+
+/* Fade-in for the whole body */
+body {
+  animation: bodyFadeIn 1.2s cubic-bezier(.4, 2, .6, 1);
+}
+
+/* Slide and fade-in for sections */
+section {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: sectionIn 1.1s cubic-bezier(.4, 2, .6, 1) 0.3s forwards;
+}
+
+/* Animate cards with a staggered effect */
+.card {
+  opacity: 0;
+  transform: translateY(30px) scale(0.97);
+  animation: cardIn 0.8s cubic-bezier(.4, 2, .6, 1) forwards;
+}
+
+.card:nth-child(1) {
+  animation-delay: 0.4s;
+}
+
+.card:nth-child(2) {
+  animation-delay: 0.55s;
+}
+
+.card:nth-child(3) {
+  animation-delay: 0.7s;
+}
+
+.card:nth-child(4) {
+  animation-delay: 0.85s;
+}
+
+.card:nth-child(5) {
+  animation-delay: 1s;
+}
+
+.card:nth-child(6) {
+  animation-delay: 1.15s;
+}
+
+.card:nth-child(7) {
+  animation-delay: 1.3s;
+}
+
+.card:nth-child(8) {
+  animation-delay: 1.45s;
+}
+
+/* Keyframes */
+@keyframes bodyFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sectionIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none;
+  z-index: 999;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  padding: 0;
+  text-align: center;
+  line-height: 50px;
+  transition: opacity 0.3s ease;
+}
+
+/* Enhanced Attractive Toggle Bar Styles */
+.btn-group[role="group"] {
+  background: linear-gradient(90deg, #fffbe6 60%, #f8f5f0 100%);
+  border-radius: 32px;
+  box-shadow: 0 4px 24px 0 rgba(255, 190, 118, 0.18), 0 1.5px 8px rgba(255, 111, 97, 0.09);
+  padding: 7px 14px;
+  margin-bottom: 1.5em;
+  position: relative;
+  overflow: hidden;
+  animation: toggleBarPop 0.8s cubic-bezier(.4, 2, .6, 1);
+}
+
+@keyframes toggleBarPop {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.btn-group[role="group"] .btn {
+  border: none;
+  background: transparent;
+  color: #ff7979;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.18rem;
+  border-radius: 24px !important;
+  transition:
+    background 0.3s,
+    color 0.3s,
+    box-shadow 0.3s,
+    transform 0.18s cubic-bezier(.4, 2, .6, 1);
+  padding: 0.7em 2.3em;
+  margin: 0 2px;
+  position: relative;
+  z-index: 1;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.btn-group[role="group"] .btn.active,
+.btn-group[role="group"] .btn:focus {
+  background: linear-gradient(90deg, #ffbe76 60%, #ff7979 100%);
+  color: #fff;
+  box-shadow: 0 4px 18px #ffbe76a0, 0 0 0 4px #fffbe6a0;
+  outline: none;
+  transform: scale(1.07);
+}
+
+.btn-group[role="group"] .btn-success.active {
+  background: linear-gradient(90deg, #b8e994 60%, #ffbe76 100%);
+  color: #2d572c;
+  box-shadow: 0 4px 18px #b8e994a0, 0 0 0 4px #fffbe6a0;
+}
+
+.btn-group[role="group"] .btn-danger.active {
+  background: linear-gradient(90deg, #ff7979 60%, #ffbe76 100%);
+  color: #fff;
+  box-shadow: 0 4px 18px #ff7979a0, 0 0 0 4px #fffbe6a0;
+}
+
+.btn-group[role="group"] .btn:not(.active):hover {
+  background: #fffbe6;
+  color: #ff7979;
+  box-shadow: 0 2px 12px #ffbe761a;
+  cursor: pointer;
+  z-index: 2;
+  transform: scale(1.04);
+}
+
+.btn-group[role="group"] .btn:active {
+  transform: scale(0.97);
+}
+
+/* Animated underline for active button */
+.btn-group[role="group"] .btn.active::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  bottom: 8px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #fff 60%, #ffbe76 100%);
+  opacity: 0.7;
+  animation: toggleBarGlow 0.5s;
+}
+
+@keyframes toggleBarGlow {
+  from {
+    opacity: 0;
+    width: 0;
+  }
+
+  to {
+    opacity: 0.7;
+    width: 100%;
+  }
+}
+
+/* Optional: Add a little bounce to icons inside the toggle bar */
+.btn-group[role="group"] .btn svg,
+.btn-group[role="group"] .btn img {
+  transition: transform 0.3s cubic-bezier(.4, 2, .6, 1);
+}
+
+.btn-group[role="group"] .btn.active svg,
+.btn-group[role="group"] .btn.active img {
+  transform: scale(1.18) rotate(-8deg);
+}
