@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Create a Profile Card</h1>
+        <form id="profileForm">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label for="picLink">Profile Picture URL:</label>
+                <input type="url" id="picLink" placeholder="https://example.com/image.jpg" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Description:</label>
+                <textarea id="description" rows="4" placeholder="Tell us about yourself" required></textarea>
+            </div>
+            <button type="submit">Create Card</button>
+        </form>
+    </div>
+
+    <div id="card-display-area" class="card-container">
+        <!-- Profile cards will be added here by JavaScript -->
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
